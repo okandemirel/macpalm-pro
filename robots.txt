@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://okandemirel.github.io/macpalm-pro/sitemap.xml
