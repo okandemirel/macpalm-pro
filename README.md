@@ -1,10 +1,12 @@
 # MacPalm Pro
 
-[![Two taps. One shortcut.](images/en-share.jpg)](https://okandemirel.github.io/macpalm-pro/)
+[![Two taps. Your rules.](images/cover-en.jpg)](https://okandemirel.github.io/macpalm-pro/)
 
 Tap the metal on either side of your MacBook’s trackpad to run a shortcut. Pick the side, the timing and the action. A double tap on the left can switch desktops. Two on the right can open Notes and Calendar in sequence.
 
 [Try the interactive demo](https://okandemirel.github.io/macpalm-pro/) · [Download for Mac](https://github.com/okandemirel/macpalm-pro/releases/latest/download/MacPalm-Pro.zip) · [Setup and privacy](https://okandemirel.github.io/macpalm-pro/guide.html) · [Türkçe](https://okandemirel.github.io/macpalm-pro/tr.html)
+
+Try the orange and blue targets in the browser, or press **F** or **J** twice. Select a different action, play back your rhythm and turn on tap sounds if you like. The demo simulates gestures without reading your sensors or running commands.
 
 ## Before you start
 

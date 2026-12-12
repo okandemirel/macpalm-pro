@@ -2,40 +2,68 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MacPalm Pro — Custom tap shortcuts for MacBook</title><meta name="description" content="Use the metal beside your MacBook trackpad for custom shortcuts. Try tap sequences, rhythms and multi-step workflows on compatible Apple silicon MacBooks.">
-<meta name="theme-color" content="#0b0c13">
+<meta name="theme-color" content="#f5f2ed">
 <link rel="canonical" href="https://okandemirel.github.io/macpalm-pro/"><link rel="alternate" hreflang="en" href="https://okandemirel.github.io/macpalm-pro/"><link rel="alternate" hreflang="tr" href="https://okandemirel.github.io/macpalm-pro/tr.html">
 <link rel="alternate" hreflang="x-default" href="https://okandemirel.github.io/macpalm-pro/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://okandemirel.github.io/macpalm-pro/"><meta property="og:title" content="MacPalm Pro — Custom tap shortcuts for MacBook">
-<meta property="og:description" content="Use the metal beside your MacBook trackpad for custom shortcuts. Try tap sequences, rhythms and multi-step workflows on compatible Apple silicon MacBooks."><meta property="og:image" content="https://okandemirel.github.io/macpalm-pro/images/en-share.jpg">
+<meta property="og:description" content="Use the metal beside your MacBook trackpad for custom shortcuts. Try tap sequences, rhythms and multi-step workflows on compatible Apple silicon MacBooks."><meta property="og:image" content="https://okandemirel.github.io/macpalm-pro/images/cover-en.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="678">
+<meta property="og:image:alt" content="MacPalm Pro demo with two tap zones beside a MacBook trackpad">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="icon.png" type="image/png"><link rel="stylesheet" href="style.css">
-<link rel="preload" as="image" href="images/palm-rests.webp"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MacPalm Pro", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 14 or later, compatible Apple silicon MacBook", "softwareVersion": "1.0.3", "url": "https://okandemirel.github.io/macpalm-pro/", "description": "Use the metal beside your MacBook trackpad for custom shortcuts. Try tap sequences, rhythms and multi-step workflows on compatible Apple silicon MacBooks.", "downloadUrl": "https://github.com/okandemirel/macpalm-pro/releases/download/v1.0.3/MacPalm-Pro.zip", "image": "https://okandemirel.github.io/macpalm-pro/icon.png", "screenshot": "https://okandemirel.github.io/macpalm-pro/images/en-presets.webp", "inLanguage": ["en", "tr", "de", "fr", "es", "ja"]}</script><script defer src="demo.js"></script></head>
-<body><header class="shell">
-<a class="brand" href="./"><img src="icon.png" alt="" width="40" height="40">MacPalm Pro</a>
-<nav aria-label="Main"><a href="./#demo">Demo</a><a href="guide.html">Guide</a><a href="./#faq">FAQ</a>
-<div class="langs"><span>EN</span><i></i><a lang="tr" hreflang="tr" href="tr.html" aria-label="Türkçe">TR</a></div><a class="btn mini light" href="./#download">Download</a></nav>
-</header><main>
-<section class="hero"><div class="hero-copy">
-<h1>Two taps.<span>One shortcut.</span></h1>
-<p>Tap the metal beside your trackpad to run your own shortcuts.</p>
-<div class="actions"><a class="btn light" href="https://github.com/okandemirel/macpalm-pro/releases/download/v1.0.3/MacPalm-Pro.zip" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a><a class="btn outline" href="#demo" id="watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg>Watch demo</a></div></div>
+<link rel="preload" href="fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="icon.png" type="image/png"><link rel="stylesheet" href="style.css?v=2">
+<link rel="preload" as="image" href="images/aluminium.webp"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MacPalm Pro", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 14 or later, compatible Apple silicon MacBook", "softwareVersion": "1.0.3", "url": "https://okandemirel.github.io/macpalm-pro/", "description": "Use the metal beside your MacBook trackpad for custom shortcuts. Try tap sequences, rhythms and multi-step workflows on compatible Apple silicon MacBooks.", "downloadUrl": "https://github.com/okandemirel/macpalm-pro/releases/download/v1.0.3/MacPalm-Pro.zip", "image": "https://okandemirel.github.io/macpalm-pro/icon.png", "screenshot": "https://okandemirel.github.io/macpalm-pro/images/en-presets.webp", "inLanguage": ["en", "tr", "de", "fr", "es", "ja"]}</script><script defer src="demo.js?v=2"></script></head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell mast">
+<a class="brand" href="./"><svg viewBox="0 0 48 32" fill="none" aria-hidden="true"><path d="M2 16h5l2-5 3 10 4-15 4 23 5-26 4 22 4-17 4 13 3-9 2 4h4"/></svg>MacPalm Pro</a>
+<div class="tools"><div class="langs"><span>EN</span><i></i><a lang="tr" hreflang="tr" href="tr.html" aria-label="Türkçe">TR</a></div>
+<a class="mini" href="./#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download</a>
+<details class="menu"><summary aria-label="Menu"><span></span></summary>
+<nav aria-label="Main"><a href="./#playground">Playground</a><a href="./#demo">Film</a><a href="guide.html">Guide</a><a href="./#faq">FAQ</a></nav></details></div>
+<nav class="wide" aria-label="Main"><a href="./#playground">Playground</a><a href="./#demo">Film</a><a href="guide.html">Guide</a><a href="./#faq">FAQ</a></nav>
+</header><main id="main">
+<section class="playground" id="playground" aria-label="Gesture simulator">
+<div class="hero">
+<div class="shell intro">
+<h1>Two taps.<br>Your rules<span>.</span></h1>
+<p>Turn the metal beside your trackpad into shortcuts you choose.</p>
+<div class="actions"><a class="btn light" href="https://github.com/okandemirel/macpalm-pro/releases/download/v1.0.3/MacPalm-Pro.zip" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a><a class="watch" href="#demo" id="watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg>Watch film</a></div>
+<div class="spec">14-day trial <span>·</span> macOS 14+</div>
+</div>
 <div class="instrument">
-<img src="images/palm-rests.webp" width="1672" height="941" fetchpriority="high" alt="The left and right palm rests of a MacBook">
-<button class="tap left" data-side="0" aria-label="Simulate two left taps"><i></i><b></b><span></span><em>Left</em></button>
-<button class="tap right" data-side="1" aria-label="Simulate two right taps"><i></i><b></b><span></span><em>Right</em></button>
-<div id="hud" role="status" aria-live="polite" aria-atomic="true"></div></div>
-<div class="try"><p>Double-tap the <strong>left</strong> or <strong>right</strong> glow to try it here.</p><div class="tray" role="group" aria-label="Simulation">
-<button aria-pressed="true">Desktops</button><button aria-pressed="false">Music</button><button aria-pressed="false">Apps</button>
-</div></div></section>
-<section id="demo" class="shell"><h2>See how it works.</h2>
+<img src="images/aluminium.webp" width="1536" height="1024" fetchpriority="high" alt="The left and right palm rests on a MacBook">
+<button class="pad left" aria-label="Tap the left palm rest twice, or press F twice" aria-keyshortcuts="F">
+<span class="rings"><i></i><i></i><i></i><i></i><b></b></span>
+<span class="leader"></span><span class="notation"><kbd>F</kbd>Double-tap</span></button><button class="pad right" aria-label="Tap the right palm rest twice, or press J twice" aria-keyshortcuts="J">
+<span class="rings"><i></i><i></i><i></i><i></i><b></b></span>
+<span class="leader"></span><span class="notation"><kbd>J</kbd>Double-tap</span></button>
+<div class="readout"><div id="hud" role="status" aria-live="polite" aria-atomic="true"></div></div>
+</div>
+</div>
+<div class="console shell">
+<button class="listen" id="play" type="button"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg></span><strong>Try a rhythm</strong></button>
+<div class="trace" aria-hidden="true"><canvas></canvas><div class="scale"><span>0.0 s</span><span>0.5</span><span>1.0</span><span>1.5</span><span>2.0</span><span>2.5</span><span>3.0 s</span></div></div>
+<label class="mode">
+<svg viewBox="0 0 32 26" aria-hidden="true"><g><rect x="2" y="8" width="21" height="16" rx="2"/><path d="M10 8V4q0-2 2-2h16q2 0 2 2v12q0 2-2 2h-5"/></g>
+<g hidden=""><path d="M10 20V6l17-4v16M10 10l17-4"/><ellipse cx="6" cy="20" rx="4" ry="3"/><ellipse cx="23" cy="18" rx="4" ry="3"/></g>
+<g hidden=""><rect x="3" y="2" width="10" height="9" rx="2"/><rect x="18" y="2" width="10" height="9" rx="2"/><rect x="3" y="15" width="10" height="9" rx="2"/><rect x="18" y="15" width="10" height="9" rx="2"/></g></svg>
+<span id="modeName">Switch desktops</span><svg viewBox="0 0 18 12" aria-hidden="true"><path d="M2 2l7 7 7-7"/></svg>
+<select id="mode" aria-label="Simulated action"><option>Switch desktops</option><option>Change tracks</option><option>Open apps</option></select></label>
+<button id="sound" aria-pressed="false" aria-label="Tap sounds" title="Tap sounds">
+<svg viewBox="0 0 28 26" aria-hidden="true"><path d="M3 9h5l7-6v20l-7-6H3z"/><path class="on" d="M19 8q5 5 0 10M22 4q9 9 0 18"/><path class="off" d="M20 10l6 6m0-6-6 6"/></svg></button>
+</div>
+</section>
+<section id="demo" class="film"><div class="shell">
+<div class="film-top"><h2><i aria-hidden="true"></i>In motion.</h2>
+<span id="duration">00:25</span><button data-photo="0">All screenshots ↗</button></div>
 <div class="split"><div class="screen">
-<video controls playsinline preload="metadata" id="movie" aria-label="Animated demo with on-screen text" poster="media/en-tap.jpg" src="media/en-tour.mp4"></video>
+<video controls playsinline preload="metadata" id="movie" aria-label="Animated demo with on-screen text" poster="images/palm-rests.webp" src="media/en-tour.mp4"></video>
 <button id="bigPlay" aria-label="Play video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg></button></div>
-<div class="steps"><button data-chapter="0" aria-pressed="true"><b>1</b><span><strong>Tap twice</strong>Try two light taps on the left palm rest to switch desktops. You choose what each side does.</span></button><button data-chapter="1" aria-pressed="false"><b>2</b><span><strong>Teach a rhythm</strong>Tap twice, pause, then tap once more. Repeat the pattern three times to teach it to your Mac.</span></button><button data-chapter="2" aria-pressed="false"><b>3</b><span><strong>Build a workflow</strong>Start your morning with Notes and Calendar. Open both with the same gesture, in the order you choose.</span></button></div></div>
-<div class="gallery"><div class="dots"><button data-photo="0">App screenshots ↗</button><a href="guide.html">Setup guide ↗</a></div>
-<a href="media/en-tour.mp4" download="MacPalm-Pro-en.mp4">Download demo ↓</a></div>
-<dialog aria-label="MacPalm Pro screenshots"><button id="close" aria-label="Close">×</button><img id="shot" alt=""><div class="dots"><button aria-label="Previous" id="prev">←</button><span id="shotTitle" aria-live="polite"></span><button aria-label="Next" id="next">→</button></div></dialog></section>
-<section class="shell" id="faq"><div id="download"><h2>Try it on your Mac.</h2>
+<div class="chapters"><div class="steps"><button data-chapter="0" aria-pressed="true"><b>01</b><span><strong>Tap twice</strong><span class="description">Try two light taps on the left palm rest to switch desktops. You choose what each side does.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg></button><button data-chapter="1" aria-pressed="false"><b>02</b><span><strong>Teach a rhythm</strong><span class="description">Tap twice, pause, then tap once more. Repeat the pattern three times to teach it to your Mac.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg></button><button data-chapter="2" aria-pressed="false"><b>03</b><span><strong>Build a workflow</strong><span class="description">Start your morning with Notes and Calendar. Open both with the same gesture, in the order you choose.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg></button></div>
+<div class="gallery"><a href="guide.html">Setup guide ↗</a><a href="media/en-tour.mp4" download="MacPalm-Pro-en.mp4">Download film ↓</a></div></div></div>
+<dialog aria-label="MacPalm Pro screenshots"><button id="close" aria-label="Close">×</button><img id="shot" alt=""><div class="dots"><button aria-label="Previous" id="prev">←</button><span id="shotTitle" aria-live="polite"></span><button aria-label="Next" id="next">→</button></div></dialog></div></section>
+<section class="shell" id="faq"><div id="download"><h2>Make it<br>yours<span>.</span></h2>
 <p>14 days free. No credit card. Check your sensors and build your first gesture before turning on real actions.</p>
 <div class="actions"><a class="btn light" href="https://github.com/okandemirel/macpalm-pro/releases/download/v1.0.3/MacPalm-Pro.zip" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a></div>
 <p class="meta">v1.0.3 · macOS 14+ · Compatible Apple silicon MacBooks</p><p class="meta">Preview release. License sales are not open yet.</p></div>
