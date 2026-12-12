@@ -6,7 +6,7 @@ a,button{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transpar
 button{cursor:pointer;background:none;letter-spacing:inherit;font:inherit;padding:0;border:none}
 button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--right);outline-offset:5px}
 img,svg,video{display:block;max-width:100%}
-h1,h2,h3{line-height:1.05;text-wrap:balance;letter-spacing:-.05em}
+h1,h2,h3{line-height:1.05;text-wrap:balance;letter-spacing:-.04em}
 h1,h2{font-weight:680}
 h2{font-size:clamp(2.5rem,4.5vw,4rem)}
 [hidden]{display:none!important}
@@ -32,7 +32,7 @@ nav>a:hover,.langs a:hover,.footlinks a:hover{color:var(--right)}
 .btn.mini{min-height:38px;font-size:14px;padding:0 21px}
 .btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;padding:clamp(32px,6vh,85px) 0 clamp(54px,8vw,102px)}
-.hero h1{font-size:clamp(4.2rem,min(9vw,11.8vh),8.4rem);line-height:.99;letter-spacing:-.067em}
+.hero h1{font-size:clamp(4.2rem,min(9vw,11.8vh),8.4rem);line-height:.99;letter-spacing:-.052em}
 .hero h1 span,.pretty{background:linear-gradient(104deg,#d58bff 3%,#b2a3ff 39%,#7ebff3 69%,#69f3f4 99%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero h1 span{display:table;margin:auto;padding:0 .08em .09em}
 .hero-copy{position:relative;z-index:2;pointer-events:none}
@@ -120,7 +120,7 @@ footer small{font-size:14px}
 .doc h2{font-size:clamp(28px,3.2vw,40px);margin:54px 0 18px;border-top:1px solid var(--line);padding-top:37px}
 .doc p,.doc li{line-height:1.66;margin-block:12px}
 .doc a:not(.btn){color:#cebaff}
-.doc img{margin:28px auto;border-radius:18px}
+.doc img{height:auto;margin:28px auto;border-radius:18px}
 .doc .btn{margin:14px 0}
 .doc .contents{display:flex;gap:10px 24px;flex-wrap:wrap}
 @media(min-width:741px){

@@ -19,6 +19,8 @@ Unzip the [signed and notarized release](https://github.com/okandemirel/macpalm-
 
 ```sh
 brew tap okandemirel/macpalm-pro https://github.com/okandemirel/macpalm-pro.git
+# If your Homebrew requires trust, review Casks/macpalm-pro.rb first.
+brew trust --cask okandemirel/macpalm-pro/macpalm-pro
 brew install --cask okandemirel/macpalm-pro/macpalm-pro
 ```
 
